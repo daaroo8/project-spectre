@@ -1,0 +1,6 @@
+{
+  "environment": "staging",
+  "debugMode": true,
+  "apiEndpoint": "http://127.0.0.1",
+  "authMethod": "token"
+}
