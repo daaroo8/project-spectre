@@ -1,6 +1,6 @@
 {
-  "environment": "staging",
-  "debugMode": true,
-  "apiEndpoint": "http://127.0.0.1",
+  "environment": "production",
+  "debugMode": false,
+  "apiEndpoint": "process.env.API_URL",
   "authMethod": "token"
 }
